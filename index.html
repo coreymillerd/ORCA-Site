@@ -124,6 +124,12 @@ section { padding: 72px 0; }
 .plan li { padding: 7px 0; border-top: 1px dashed var(--line); }
 .plan .free-note { color: var(--steel); font-size: 0.88rem; }
 .fine { margin-top: 18px; font-size: 0.9rem; color: var(--steel); }
+.addons-head { margin: 48px 0 18px; display: grid; gap: 8px; }
+.addons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.addon { background: var(--paper); border: 2px solid var(--ink); border-top: 6px solid var(--tag); border-radius: 6px; padding: 18px 20px; display: grid; gap: 8px; align-content: start; }
+.addon .price { font-size: 2.2rem; }
+.addon .unit { font: 500 0.8rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--steel); }
+.addon p { color: var(--steel); font-size: 0.92rem; }
 
 .about { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 48px; }
 .about p + p { margin-top: 16px; }
@@ -139,12 +145,13 @@ footer { border-top: 2px solid var(--ink); padding: 26px 0 40px; font-size: 0.92
   .hero-grid, .story, .about, .share, .vs { grid-template-columns: 1fr; }
   .features { grid-template-columns: 1fr 1fr; }
   .plans { grid-template-columns: 1fr 1fr; }
+  .addons { grid-template-columns: 1fr 1fr; }
   .roles { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 560px) {
   body { font-size: 16px; }
   section { padding: 52px 0; }
-  .features, .plans, .roles { grid-template-columns: 1fr; }
+  .features, .plans, .roles, .addons { grid-template-columns: 1fr; }
   .ticket dl { grid-template-columns: 96px 1fr; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
@@ -307,7 +314,17 @@ footer { border-top: 2px solid var(--ink); padding: 26px 0 40px; font-size: 0.92
       <div class="plan"><h3>Pro</h3><div class="price"><span class="amt" data-m="249" data-y="2490">$249</span> <small class="per">/ month</small></div>
         <ul><li>200 assets</li><li>2 admins, 2 managers</li><li>12 technicians</li><li>Everything in Starter</li></ul></div>
     </div>
-    <p class="fine">Prices in US dollars. Need more than 200 assets? Email <a href="mailto:support@orcacmms.com">support@orcacmms.com</a>.</p>
+    <div class="addons-head">
+      <h3>Need more? Add only what you use.</h3>
+      <p class="lede" style="font-size:1rem">Add-ons can be added to any paid plan, so you can grow past your plan limits without moving up a plan.</p>
+    </div>
+    <div class="addons">
+      <div class="addon"><span class="unit">Additional assets</span><div class="price"><span class="amt" data-m="99" data-y="990">$99</span> <small class="per">/ month</small></div><p>Per 100 assets</p></div>
+      <div class="addon"><span class="unit">Additional technicians</span><div class="price"><span class="amt" data-m="25" data-y="250">$25</span> <small class="per">/ month</small></div><p>Per 5 technicians</p></div>
+      <div class="addon"><span class="unit">Additional managers</span><div class="price"><span class="amt" data-m="15" data-y="150">$15</span> <small class="per">/ month</small></div><p>Per each manager</p></div>
+      <div class="addon"><span class="unit">Additional admins</span><div class="price"><span class="amt" data-m="15" data-y="150">$15</span> <small class="per">/ month</small></div><p>Per each admin</p></div>
+    </div>
+    <p class="fine">Prices in US dollars. Applicable taxes are added at checkout. Need more than 200 assets? Add them in blocks of 100, or email <a href="mailto:support@orcacmms.com">support@orcacmms.com</a>.</p>
   </div>
 </section>
 
